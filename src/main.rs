@@ -129,7 +129,7 @@ fn main() {
             // Handle punctuation by splitting it from words
             let mut current = String::new();
             for c in word.chars() {
-                if c.is_ascii_punctuation() {
+                if c.is_ascii_punctuation() {   
                     if !current.is_empty() {
                         vocab_set.insert(current.clone());
                         current.clear();
